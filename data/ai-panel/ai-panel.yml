@@ -1,0 +1,10 @@
+name: "ai-panel"
+description: "Self-hosted AI API gateway in Go (Kratos) with a React console, MIT-licensed and shipped as a single Docker image. It puts upstream keys from OpenAI, Anthropic, Google, DeepSeek, OpenRouter and others behind OpenAI- and Anthropic-compatible endpoints, with key pools, failover, RPM/TPM limits and per-key metering. Includes the tools to resell model access: per-customer keys, prepaid balances, price multipliers and recharge packages. Resellers must check that this is allowed by their upstream providers' terms."
+source_url: "https://github.com/ai-dashboad/ai-panel"
+category: "Software Development"
+tags:
+  - "self-hosted"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Go (Kratos), with a React console\n- Deployment: a single Docker image, Docker Compose or a one-command VPS install; SQLite by default, PostgreSQL optional\n- Features: OpenAI- and Anthropic-compatible endpoints with cross-protocol conversion, upstream key pools with health checks and failover, RPM/TPM limits, per-key metering\n\nIncludes the tools to resell model access: per-customer keys, prepaid balances, price multipliers and recharge packages. Resellers must check that this is allowed by their upstream providers' terms.\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Repository: <https://github.com/ai-dashboad/ai-panel>\n- Docs: <https://docs.ai.dtok.io>\n\nLicense: MIT.\n"
+updated_at: "2026-12-20 16:00"
